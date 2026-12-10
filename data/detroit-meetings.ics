@@ -5,7 +5,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251103T100000
 DTEND;TZID="UTC-05:00":20251103T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:fa91886e9f29dabe23b1497434a9224168a4a9f4@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=238414\\nDetails: https://pub-detroitmi.escribemeetings.com
@@ -20,7 +20,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251105T100000
 DTEND;TZID="UTC-05:00":20251105T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:63f6ca6a6f7bf83e7ba25c0d199123f8394e9da9@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=238450\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251105T130000
 DTEND;TZID="UTC-05:00":20251105T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:36ccd1e6ae7562ab6ba5b41e75afcd896cfd9bc7@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=238464\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -54,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251106T100000
 DTEND;TZID="UTC-05:00":20251106T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:4531de3a469cc7a8c517b77972d2b0cc5f55004d@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=238506\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -71,7 +71,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251110T100000
 DTEND;TZID="UTC-05:00":20251110T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:6c8f3e281f12a8ce12c5f506202857c2b0e72dc7@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=238795\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251112T100000
 DTEND;TZID="UTC-05:00":20251112T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:19390969180b0d08359c8a3bd944f3c97abf1255@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=239190\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -105,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251113T100000
 DTEND;TZID="UTC-05:00":20251113T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:9f8f0eeb85da84db26cf0f8b7c947f9a1ee394c5@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=239242\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20251114T100000
 DTEND;TZID="UTC-05:00":20251114T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:1261aabe2ebfd29fad8fd8dcc87538b2b18c558b@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=239171\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -139,7 +139,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251117T100000
 DTEND;TZID="UTC-05:00":20251117T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:102609a6196240e8f095c44bde5d678d408f2ccd@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=239742\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -156,7 +156,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20251118T100000
 DTEND;TZID="UTC-05:00":20251118T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:88abefb3c204f0864425c51169094e4435118e77@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=240036\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -173,7 +173,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Special Session: Meeting
 DTSTART;TZID="UTC-05:00":20251118T140000
 DTEND;TZID="UTC-05:00":20251118T150000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:eba913f865bc3fbdab83a01c87dd9bce714cd744@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=239752\\nDetails: https://pub-detroitmi.escribemeetings.com
@@ -188,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251119T100000
 DTEND;TZID="UTC-05:00":20251119T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:381bb1a9cf18bfad37bef54bf6b9c0ebbb82d23a@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=240175\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -205,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251119T130000
 DTEND;TZID="UTC-05:00":20251119T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:bbf93876bf69fba903134ada932fc4bc40eee125@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=240195\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -222,7 +222,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251120T100000
 DTEND;TZID="UTC-05:00":20251120T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:c8b84698589a0e217a11fd3dc7108a79c61fa93d@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=240642\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -239,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251120T130000
 DTEND;TZID="UTC-05:00":20251120T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:9b9a5e5af3e7a7c98338fba87455e9422b8e894f@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=240530\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -256,7 +256,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20251124T100000
 DTEND;TZID="UTC-05:00":20251124T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:ba8ea19067475885976ebec0fcdab2215ba85ebb@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=241115\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -273,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20251125T100000
 DTEND;TZID="UTC-05:00":20251125T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:54c8a8c0255692dad1bfdd7850b965024e8d5105@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=242318\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -290,7 +290,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Special Session: Meeting
 DTSTART;TZID="UTC-05:00":20260105T100000
 DTEND;TZID="UTC-05:00":20260105T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:e0f1460b717c3d04eef8cd4485776d6a44429fe5@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=243391\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -307,7 +307,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20260106T100000
 DTEND;TZID="UTC-05:00":20260106T120000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:90617995cf84184a9617fb01854992988ee05478@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=243502\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -324,7 +324,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260107T100000
 DTEND;TZID="UTC-05:00":20260107T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:2d1b3f4a0b7810f1e164e50c5189d6b41fc8b726@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=243514\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -341,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260107T130000
 DTEND;TZID="UTC-05:00":20260107T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:eca9845c46d89d69f863e5618b2c8464643d30d1@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=243523\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -358,7 +358,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260108T100000
 DTEND;TZID="UTC-05:00":20260108T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:a08ed3188f5dc822196e6f342fb31351568f422a@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=243535\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -375,7 +375,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260108T130000
 DTEND;TZID="UTC-05:00":20260108T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:bda75c10c5198180c73c42bd4bb3a2c4dd29ef26@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=243539\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -392,7 +392,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260112T100000
 DTEND;TZID="UTC-05:00":20260112T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:0d10a74baf586d38d92c8a210883dec2d7d506b7@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=243783\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -409,7 +409,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20260113T100000
 DTEND;TZID="UTC-05:00":20260113T120000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:8d943bb233b2dd2867e668eec027b1eda7f14c11@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244356\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -426,7 +426,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260114T100000
 DTEND;TZID="UTC-05:00":20260114T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:0d3ec27772c87a4de5b018b7e8ede536c010f4b1@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244454\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -443,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260114T130000
 DTEND;TZID="UTC-05:00":20260114T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:79bbd93996f1da14e6e8d55efce0ba32782b16e0@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244493\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -460,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260115T100000
 DTEND;TZID="UTC-05:00":20260115T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:167e331b95f1dccbbc5adf615f88ec0cd6fd83dd@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244467\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -477,7 +477,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260115T130000
 DTEND;TZID="UTC-05:00":20260115T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:1b5c3da79ca46c3187541b699782d6c38cda7c27@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244477\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -494,7 +494,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20260120T100000
 DTEND;TZID="UTC-05:00":20260120T120000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:0aac933ee0e5d98ea541931c01741bf23766a60e@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244845\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -511,7 +511,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260121T100000
 DTEND;TZID="UTC-05:00":20260121T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:eb1c14fbceb89a633870539948b83a325f0fa6bf@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244950\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -528,7 +528,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260121T130000
 DTEND;TZID="UTC-05:00":20260121T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:26016a60df89387561293257ee07b00b7c39230e@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244902\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -545,7 +545,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260122T100000
 DTEND;TZID="UTC-05:00":20260122T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:bd56b53ace53610d54b4d642b72345595f8b58d3@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244924\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -562,7 +562,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260122T130000
 DTEND;TZID="UTC-05:00":20260122T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:40781f1cbde75e71dbec455192a931f1cc277c65@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244910\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -579,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:Committee of the Whole: Meeting
 DTSTART;TZID="UTC-05:00":20260123T100000
 DTEND;TZID="UTC-05:00":20260123T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:e631fa6634a8a4cea1e7cf06281569581252342e@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=244983\\nDetails: https://pub-detroitmi.escribemeetings.com
@@ -594,7 +594,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260126T100000
 DTEND;TZID="UTC-05:00":20260126T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:b35049f15f9950d3cd71c3653dfae2215fea9214@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=245156\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -611,7 +611,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20260127T100000
 DTEND;TZID="UTC-05:00":20260127T120000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:be6801f26a2ebe2d04dbf9db584411d6107dbb2e@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=245450\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -628,7 +628,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260128T100000
 DTEND;TZID="UTC-05:00":20260128T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:fa56d89a2a60c4f6f54c61076fc6b07f8c1cf332@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=245647\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -645,7 +645,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260128T130000
 DTEND;TZID="UTC-05:00":20260128T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:f3b03eb022916e7f2b3e29cc92e4b5b1d91f1897@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=245525\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -662,7 +662,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260129T100000
 DTEND;TZID="UTC-05:00":20260129T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:3b835115375526bd3efb11a87b9281a8f770ff71@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=245811\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -679,7 +679,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260129T130000
 DTEND;TZID="UTC-05:00":20260129T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:c369aec5533254d9372434c48b65d61039324b9c@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=245820\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -696,7 +696,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260202T100000
 DTEND;TZID="UTC-05:00":20260202T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:16f0531d82c5e0b10928fdc8880e3113dc862b3b@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=246689\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -713,7 +713,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20260203T100000
 DTEND;TZID="UTC-05:00":20260203T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:3cab054e490759d706aae2124924696641b760ac@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=247798\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -730,7 +730,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260204T100000
 DTEND;TZID="UTC-05:00":20260204T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:a3d03c73b1dbd18fff7be84aee580413f6aec030@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=247924\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -747,7 +747,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260204T130000
 DTEND;TZID="UTC-05:00":20260204T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:d39a47d32b6fa6c596672010d2454a2e079db106@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=247937\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -764,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260205T100000
 DTEND;TZID="UTC-05:00":20260205T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:ac235e7bacc62a4d9d35db0737a2c4ae96a78b72@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=247957\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -781,7 +781,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260205T130000
 DTEND;TZID="UTC-05:00":20260205T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:0a55a21669b04e8cf8de86972e4841edda4b0d30@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=247978\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -798,7 +798,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Special Session: Meeting
 DTSTART;TZID="UTC-05:00":20260205T143000
 DTEND;TZID="UTC-05:00":20260205T153000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:b9a717d262f295d782fd350d56bc9917246c0e14@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=247965\\nDetails: https://pub-detroitmi.escribemeetings.com
@@ -813,7 +813,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260209T100000
 DTEND;TZID="UTC-05:00":20260209T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:db3c6cc4e13aab3e1212ce3a66e25900050e70c4@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=248336\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -830,7 +830,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20260210T100000
 DTEND;TZID="UTC-05:00":20260210T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:25c31407f5524495c2a209188c5f8ac075b28e02@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249302\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -847,7 +847,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260211T100000
 DTEND;TZID="UTC-05:00":20260211T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:572981131a02b71b0456edc680eaebc41e135b97@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249494\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -864,7 +864,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260211T130000
 DTEND;TZID="UTC-05:00":20260211T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:b97c0c9537a2cabddfaff4b7788dc76dc1905a69@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249318\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -881,7 +881,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260212T100000
 DTEND;TZID="UTC-05:00":20260212T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:014e60aafa97db71d4ca6feb45e6149003fdb1b9@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249561\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -898,7 +898,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260212T130000
 DTEND;TZID="UTC-05:00":20260212T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:4731fbd592104633b2c0c5700f2e8c5ae94d2e20@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249571\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -915,7 +915,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260216T100000
 DTEND;TZID="UTC-05:00":20260216T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:f1ceeaaed97543b1ebd5ec75e87dbf14baf97224@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249696\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -932,7 +932,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20260217T100000
 DTEND;TZID="UTC-05:00":20260217T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:2dff7ad871bf88970e7fc534cd42e8480ba22d1f@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=250482\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -949,7 +949,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260218T100000
 DTEND;TZID="UTC-05:00":20260218T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:ffda0343f9d80aebfdcb6b14b85e67b51e2b1706@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=250597\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -966,7 +966,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260218T130000
 DTEND;TZID="UTC-05:00":20260218T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:ecd57d5ad6b415dbf8a17ca194b1db91bdcfe5a1@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=250508\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -983,7 +983,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260219T100000
 DTEND;TZID="UTC-05:00":20260219T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:d857bc0057b50cd33e268c71fdb010f8ba203a9c@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=250618\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1000,7 +1000,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260219T130000
 DTEND;TZID="UTC-05:00":20260219T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:b1b4637860461efbbf794f74c244481b24e684ab@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=250638\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1017,7 +1017,7 @@ BEGIN:VEVENT
 SUMMARY:Committee of the Whole: Meeting
 DTSTART;TZID="UTC-05:00":20260219T143000
 DTEND;TZID="UTC-05:00":20260219T153000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:db573a34078585b3e91ef86d9151b7ff28bba20f@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=250646\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1034,7 +1034,7 @@ BEGIN:VEVENT
 SUMMARY:Public Health and Safety Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260223T100000
 DTEND;TZID="UTC-05:00":20260223T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:095c55ea89bdefcff28824250637e9fcff267975@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=250901\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1051,7 +1051,7 @@ BEGIN:VEVENT
 SUMMARY:Community Development Block Grant: Meeting
 DTSTART;TZID="UTC-05:00":20260223T130000
 DTEND;TZID="UTC-05:00":20260223T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:11e9b292ec4d202e68646fc1c2033a1b2d156fc3@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249822\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1068,7 +1068,7 @@ BEGIN:VEVENT
 SUMMARY:City Council Formal Session: Meeting
 DTSTART;TZID="UTC-05:00":20260224T100000
 DTEND;TZID="UTC-05:00":20260224T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:f07b246feaf2d0db8a24429f98716c1670fb3d4a@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=251514\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1085,7 +1085,7 @@ BEGIN:VEVENT
 SUMMARY:Internal Operations Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260225T100000
 DTEND;TZID="UTC-05:00":20260225T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:a7a42e9e4bd30cc7727d20e8cf2b10b3a788de61@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=251586\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1102,7 +1102,7 @@ BEGIN:VEVENT
 SUMMARY:Budget\, Finance And Audit Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260225T130000
 DTEND;TZID="UTC-05:00":20260225T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:f8d5930284e3f1f5326edef3b88140444c4e555e@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=251536\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1119,7 +1119,7 @@ BEGIN:VEVENT
 SUMMARY:Community Development Block Grant: Meeting
 DTSTART;TZID="UTC-05:00":20260225T140000
 DTEND;TZID="UTC-05:00":20260225T150000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:f4a7a9c8e6ecae5bd6e5d425c1483a30f53f7183@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249826\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1136,7 +1136,7 @@ BEGIN:VEVENT
 SUMMARY:Planning and Economic Development Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260226T100000
 DTEND;TZID="UTC-05:00":20260226T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:452981c3be9fe8f4a1464d66c4911319a6a84e6e@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=251624\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1153,7 +1153,7 @@ BEGIN:VEVENT
 SUMMARY:Neighborhood and Community Services Standing Committee: Meeting
 DTSTART;TZID="UTC-05:00":20260226T130000
 DTEND;TZID="UTC-05:00":20260226T140000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:19cf4f3009f8b213231606fee2632ea351d02106@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=251705\\nMinutes: https://pub-detroitmi.escribemeetings.com
@@ -1170,7 +1170,7 @@ BEGIN:VEVENT
 SUMMARY:Community Development Block Grant: Meeting
 DTSTART;TZID="UTC-05:00":20260226T140000
 DTEND;TZID="UTC-05:00":20260226T150000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:744497b5236547afefebfc42a25f86acbbbaa6c7@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=249830\\nDetails: https://pub-detroitmi.escribemeetings.com
@@ -1185,7 +1185,7 @@ BEGIN:VEVENT
 SUMMARY:Community Development Block Grant: Meeting
 DTSTART;TZID="UTC-05:00":20260227T100000
 DTEND;TZID="UTC-05:00":20260227T110000
-DTSTAMP:20261208T014923Z
+DTSTAMP:20261210T025135Z
 UID:784ad44c6056677895aa4dfec63fd79743a31039@escribe-detroitmi
 DESCRIPTION:Agenda: https://pub-detroitmi.escribemeetings.com/FileStream.a
  shx?DocumentId=250091\\nDetails: https://pub-detroitmi.escribemeetings.com
